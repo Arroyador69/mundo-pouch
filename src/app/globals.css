@@ -18,8 +18,6 @@
   --color-mist: var(--mist);
   --color-ice: var(--ice);
   --color-ice-deep: var(--ice-deep);
-  --font-display: var(--font-display);
-  --font-body: var(--font-body);
 }
 
 * {

@@ -1,19 +1,21 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Syne } from "next/font/google";
+import localFont from "next/font/local";
 import { CookieBanner } from "@/components/CookieBanner";
 import { company } from "@/data/company";
 import "./globals.css";
 
-const display = Syne({
-  subsets: ["latin"],
+const display = localFont({
+  src: "../fonts/syne.woff2",
   variable: "--font-display",
-  weight: ["600", "700", "800"],
+  weight: "600 800",
+  display: "swap",
 });
 
-const body = Space_Grotesk({
-  subsets: ["latin"],
+const body = localFont({
+  src: "../fonts/space-grotesk.woff2",
   variable: "--font-body",
-  weight: ["400", "500", "600", "700"],
+  weight: "400 700",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
