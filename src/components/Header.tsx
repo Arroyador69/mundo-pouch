@@ -111,7 +111,7 @@ export function Header({ solid = false }: { solid?: boolean }) {
           <a
             href={`mailto:${company.email}`}
             onClick={closeMenu}
-            className="mt-4 inline-flex items-center justify-center bg-white px-4 py-3 text-sm font-semibold uppercase tracking-[0.14em] text-black"
+            className="btn-primary mt-4 w-full justify-center"
           >
             Email us
           </a>
