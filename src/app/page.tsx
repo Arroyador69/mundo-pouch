@@ -28,7 +28,7 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,12,15,0.45)_0%,rgba(10,12,15,0.2)_40%,rgba(10,12,15,0.9)_100%)]" />
         </div>
 
-        <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-4 pb-12 pt-32 sm:px-5 sm:pb-16 sm:pt-36 md:px-8 md:pb-20 md:pt-40">
+        <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-4 pb-12 pt-36 sm:px-5 sm:pb-16 sm:pt-40 md:px-8 md:pb-20 md:pt-44">
           <div className="w-full max-w-3xl">
             <p className="animate-rise text-[10px] uppercase tracking-[0.22em] text-ice sm:text-[11px] sm:tracking-[0.28em]">
               Official GREATEST B2B partner
