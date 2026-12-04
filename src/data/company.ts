@@ -1,6 +1,7 @@
 export const company = {
   brand: "mundopouch.eu",
   legalName: "Mundo Food & Pouch Export Oy",
+  legalNameLines: ["Mundo Food & Pouch", "Export Oy"] as const,
   businessId: "2781468-8",
   vat: "FI27814688",
   phone: "+358403738332",
