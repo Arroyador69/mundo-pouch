@@ -25,10 +25,10 @@ export function CookieBanner() {
   if (!ready || consent) return null;
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-ink/95 p-4 backdrop-blur-md md:p-5">
+    <div className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-ink/95 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] backdrop-blur-md md:p-5">
       <div className="mx-auto flex max-w-7xl flex-col gap-4 md:flex-row md:items-end md:justify-between">
         <div className="max-w-3xl">
-          <p className="font-[family-name:var(--font-display)] text-lg font-bold text-frost">
+          <p className="font-[family-name:var(--font-display)] text-base font-bold text-frost sm:text-lg">
             Cookie preferences
           </p>
           <p className="mt-2 text-sm leading-relaxed text-mist">
@@ -44,18 +44,18 @@ export function CookieBanner() {
             .
           </p>
         </div>
-        <div className="flex flex-wrap gap-2">
+        <div className="flex w-full flex-col gap-2 sm:w-auto sm:flex-row sm:flex-wrap">
           <button
             type="button"
             onClick={() => save("essential")}
-            className="border border-frost/25 px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-frost transition hover:border-ice hover:text-ice"
+            className="btn-secondary w-full justify-center px-4 py-2 text-xs sm:w-auto"
           >
             Essential only
           </button>
           <button
             type="button"
             onClick={() => save("accepted")}
-            className="bg-frost px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-ink transition hover:bg-ice"
+            className="btn-primary w-full justify-center px-4 py-2 text-xs sm:w-auto"
           >
             Accept all
           </button>

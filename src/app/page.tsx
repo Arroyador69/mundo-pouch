@@ -28,33 +28,27 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,12,15,0.45)_0%,rgba(10,12,15,0.2)_40%,rgba(10,12,15,0.9)_100%)]" />
         </div>
 
-        <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-5 pb-16 pt-32 md:px-8 md:pb-20">
-          <div className="max-w-3xl">
-            <p className="animate-rise text-[11px] uppercase tracking-[0.28em] text-ice">
+        <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-4 pb-12 pt-28 sm:px-5 sm:pb-16 sm:pt-32 md:px-8 md:pb-20">
+          <div className="w-full max-w-3xl">
+            <p className="animate-rise text-[10px] uppercase tracking-[0.22em] text-ice sm:text-[11px] sm:tracking-[0.28em]">
               Official GREATEST B2B partner
             </p>
-            <h1 className="animate-rise-delay mt-4 font-[family-name:var(--font-display)] text-5xl font-extrabold leading-[0.92] tracking-tight text-frost sm:text-6xl md:text-7xl">
+            <h1 className="animate-rise-delay break-brand mt-4 font-[family-name:var(--font-display)] text-[2.25rem] font-extrabold leading-[0.95] tracking-tight text-frost sm:text-5xl md:text-6xl lg:text-7xl">
               {company.brand}
             </h1>
-            <p className="animate-rise-delay mt-3 text-sm uppercase tracking-[0.14em] text-mist">
+            <p className="animate-rise-delay mt-3 text-[11px] uppercase leading-relaxed tracking-[0.12em] text-mist sm:text-sm sm:tracking-[0.14em]">
               {company.legalName}
             </p>
-            <p className="animate-rise-delay-2 mt-6 max-w-xl text-base leading-relaxed text-mist md:text-lg">
+            <p className="animate-rise-delay-2 mt-5 max-w-xl text-[15px] leading-relaxed text-mist sm:mt-6 sm:text-base md:text-lg">
               Wholesale supply from a professional logistics setup — catalog ready
               for commercial calls with retailers, distributors, and partners.
               No public prices: request exact terms, taxes, and landed costs directly.
             </p>
-            <div className="animate-rise-delay-2 mt-8 flex flex-wrap gap-3">
-              <a
-                href="#catalog"
-                className="bg-frost px-6 py-3 text-sm font-semibold uppercase tracking-[0.16em] text-ink transition hover:bg-ice"
-              >
+            <div className="animate-rise-delay-2 mt-7 flex w-full flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap">
+              <a href="#catalog" className="btn-primary w-full justify-center sm:w-auto">
                 View catalog
               </a>
-              <a
-                href="#partner"
-                className="border border-frost/30 px-6 py-3 text-sm font-semibold uppercase tracking-[0.16em] text-frost transition hover:border-ice hover:text-ice"
-              >
+              <a href="#partner" className="btn-secondary w-full justify-center sm:w-auto">
                 Malta partnership
               </a>
             </div>
@@ -62,10 +56,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="catalog" className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
+      <section id="catalog" className="mx-auto max-w-7xl px-4 py-14 sm:px-5 sm:py-16 md:px-8 md:py-20">
         <div className="max-w-2xl">
           <p className="text-[11px] uppercase tracking-[0.28em] text-ice">Product catalog</p>
-          <h2 className="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold tracking-tight text-frost md:text-5xl">
+          <h2 className="mt-4 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-frost sm:text-4xl md:text-5xl">
             GREATEST lineup for wholesale.
           </h2>
           <p className="mt-4 text-mist">
@@ -111,10 +105,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="partner" className="mx-auto grid max-w-7xl gap-10 px-5 py-16 md:grid-cols-2 md:px-8 md:py-20">
+      <section id="partner" className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-5 sm:py-16 md:grid-cols-2 md:px-8 md:py-20">
         <div>
           <p className="text-[11px] uppercase tracking-[0.28em] text-ice">Partnership</p>
-          <h2 className="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold tracking-tight text-frost md:text-5xl">
+          <h2 className="mt-4 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-frost sm:text-4xl md:text-5xl">
             Looking for partners — especially in Malta.
           </h2>
           <p className="mt-5 text-base leading-relaxed text-mist">
@@ -155,10 +149,10 @@ export default function HomePage() {
       </section>
 
       <section id="contact" className="border-t border-line bg-ink-soft">
-        <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 md:grid-cols-[0.9fr_1.1fr] md:px-8 md:py-20">
+        <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:gap-12 sm:px-5 sm:py-16 md:grid-cols-[0.9fr_1.1fr] md:px-8 md:py-20">
           <div>
             <p className="text-[11px] uppercase tracking-[0.28em] text-ice">Contact</p>
-            <h2 className="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold tracking-tight text-frost md:text-5xl">
+            <h2 className="mt-4 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-frost sm:text-4xl md:text-5xl">
               Talk wholesale.
             </h2>
             <p className="mt-4 max-w-md text-mist">

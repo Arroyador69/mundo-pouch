@@ -50,6 +50,50 @@ a {
   text-decoration: none;
 }
 
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--frost);
+  color: #0a0c0f !important;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: var(--ice);
+  color: #0a0c0f !important;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(243, 246, 248, 0.3);
+  background: transparent;
+  color: var(--frost) !important;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-secondary:hover {
+  border-color: var(--ice);
+  color: var(--ice) !important;
+}
+
+.break-brand {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
 img {
   max-width: 100%;
   height: auto;

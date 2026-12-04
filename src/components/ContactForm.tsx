@@ -65,10 +65,7 @@ export function ContactForm() {
         />
       </label>
       <div className="md:col-span-2">
-        <button
-          type="submit"
-          className="inline-flex items-center justify-center bg-frost px-6 py-3 text-sm font-semibold uppercase tracking-[0.16em] text-ink transition hover:bg-ice"
-        >
+        <button type="submit" className="btn-primary">
           Request commercial terms
         </button>
         {sent ? (

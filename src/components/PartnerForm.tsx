@@ -87,10 +87,7 @@ export function PartnerForm() {
           defaultValue="I am interested in becoming a partner in Malta. Please send exact pricing, tax information, nicotine stamp / fiscal stamp costs on the pack, and the full cost structure with and without taxes."
         />
       </label>
-      <button
-        type="submit"
-        className="justify-self-start bg-frost px-6 py-3 text-sm font-semibold uppercase tracking-[0.16em] text-ink transition hover:bg-ice"
-      >
+      <button type="submit" className="btn-primary justify-self-start">
         Request Malta terms
       </button>
       {sent ? (
