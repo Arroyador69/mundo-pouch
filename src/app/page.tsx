@@ -113,16 +113,16 @@ export default function HomePage() {
           </h2>
           <p className="mt-5 text-base leading-relaxed text-mist">
             Our priority market right now is <strong className="font-semibold text-frost">Malta</strong>.
-            We are also open to partners in the Canary Islands and Alicante. If you are
-            interested, send your email and we will share exact pricing and the full
-            commercial structure for your market.
+            We are also open to partners in the Canary Islands and the wider Alicante
+            area. If you are interested, send your email and we will share exact pricing
+            and the full commercial structure for your market.
           </p>
           <ul className="mt-6 space-y-3 text-sm text-mist">
             <li className="border-l border-ice/40 pl-4">
               Priority: Malta wholesale opportunity
             </li>
             <li className="border-l border-ice/40 pl-4">
-              Also open: Canary Islands &amp; Alicante
+              Also open: Canary Islands &amp; Alicante area
             </li>
             <li className="border-l border-ice/40 pl-4">
               Wholesale prices (ex-tax / net)
@@ -142,7 +142,7 @@ export default function HomePage() {
           <p className="text-[11px] uppercase tracking-[0.2em] text-ice">Request information</p>
           <p className="mt-3 text-sm text-mist">
             Leave your email and we will send confidential terms — Malta first, also
-            Canary Islands and Alicante.
+            the Canary Islands and the Alicante area.
           </p>
           <PartnerForm />
         </div>

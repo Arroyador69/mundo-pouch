@@ -62,7 +62,7 @@ export function PartnerForm() {
         <input
           name="company"
           className="border border-line bg-ink px-4 py-3 text-frost outline-none transition focus:border-ice/50"
-          placeholder="Company in Malta / Canary Islands / Alicante"
+          placeholder="Company in Malta / Canary Islands / Alicante area"
         />
       </label>
       <label className="grid gap-2 text-sm">
@@ -74,7 +74,7 @@ export function PartnerForm() {
         >
           <option value="Malta">Malta (priority)</option>
           <option value="Canary Islands">Canary Islands</option>
-          <option value="Alicante">Alicante</option>
+          <option value="Alicante area">Alicante area</option>
         </select>
       </label>
       <label className="grid gap-2 text-sm">
@@ -83,7 +83,7 @@ export function PartnerForm() {
           name="message"
           rows={4}
           className="border border-line bg-ink px-4 py-3 text-frost outline-none transition focus:border-ice/50"
-          placeholder="Tell us about your retail/wholesale activity in Malta, the Canary Islands, or Alicante."
+          placeholder="Tell us about your retail/wholesale activity in Malta, the Canary Islands, or the Alicante area."
           defaultValue="I am interested in becoming a partner in Malta. Please send exact pricing, tax information, nicotine stamp / fiscal stamp costs on the pack, and the full cost structure with and without taxes."
         />
       </label>
