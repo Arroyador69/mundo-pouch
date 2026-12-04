@@ -116,6 +116,11 @@ img {
   animation: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
 }
 
+.prose-legal strong {
+  color: var(--frost);
+  font-weight: 600;
+}
+
 .hero-media {
   animation: drift 18s ease-in-out alternate infinite;
 }

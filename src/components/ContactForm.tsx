@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import { company } from "@/data/company";
 
 export function ContactForm() {
   const [sent, setSent] = useState(false);
@@ -9,17 +10,17 @@ export function ContactForm() {
     event.preventDefault();
     const form = event.currentTarget;
     const data = new FormData(form);
-    const company = String(data.get("company") || "");
+    const companyName = String(data.get("company") || "");
     const name = String(data.get("name") || "");
     const email = String(data.get("email") || "");
     const message = String(data.get("message") || "");
 
-    const subject = encodeURIComponent(`B2B inquiry — ${company || "Mundo Pouch"}`);
+    const subject = encodeURIComponent(`B2B inquiry — ${companyName || company.brand}`);
     const body = encodeURIComponent(
-      `Name: ${name}\nCompany: ${company}\nEmail: ${email}\n\n${message}`,
+      `Name: ${name}\nCompany: ${companyName}\nEmail: ${email}\n\n${message}`,
     );
 
-    window.location.href = `mailto:sales@mundopouch.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:${company.email}?subject=${subject}&body=${body}`;
     setSent(true);
   }
 
@@ -30,7 +31,7 @@ export function ContactForm() {
         <input
           required
           name="name"
-          className="rounded-none border border-line bg-ink-soft px-4 py-3 text-frost outline-none transition focus:border-ice/50"
+          className="border border-line bg-ink-soft px-4 py-3 text-frost outline-none transition focus:border-ice/50"
           placeholder="Alex Rivera"
         />
       </label>
@@ -39,7 +40,7 @@ export function ContactForm() {
         <input
           required
           name="company"
-          className="rounded-none border border-line bg-ink-soft px-4 py-3 text-frost outline-none transition focus:border-ice/50"
+          className="border border-line bg-ink-soft px-4 py-3 text-frost outline-none transition focus:border-ice/50"
           placeholder="Retail / wholesale company"
         />
       </label>
@@ -49,7 +50,7 @@ export function ContactForm() {
           required
           type="email"
           name="email"
-          className="rounded-none border border-line bg-ink-soft px-4 py-3 text-frost outline-none transition focus:border-ice/50"
+          className="border border-line bg-ink-soft px-4 py-3 text-frost outline-none transition focus:border-ice/50"
           placeholder="you@company.com"
         />
       </label>
@@ -59,7 +60,7 @@ export function ContactForm() {
           required
           name="message"
           rows={5}
-          className="rounded-none border border-line bg-ink-soft px-4 py-3 text-frost outline-none transition focus:border-ice/50"
+          className="border border-line bg-ink-soft px-4 py-3 text-frost outline-none transition focus:border-ice/50"
           placeholder="Tell us about your market, volume, and the GREATEST SKUs you want to stock."
         />
       </label>
@@ -72,7 +73,7 @@ export function ContactForm() {
         </button>
         {sent ? (
           <p className="mt-3 text-sm text-ice">
-            Opening your email client… If nothing opens, write to sales@mundopouch.com.
+            Opening your email client… If nothing opens, write to {company.email}.
           </p>
         ) : (
           <p className="mt-3 text-sm text-mist">
