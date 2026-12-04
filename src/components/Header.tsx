@@ -11,37 +11,56 @@ export function Header({ solid = false }: { solid?: boolean }) {
           : "absolute inset-x-0 top-0 z-30"
       }
     >
-      <div className="mx-auto max-w-7xl px-4 py-3 sm:px-5 sm:py-4 md:px-8 md:py-6">
-        <div className="flex items-center justify-between gap-3">
-          <Link href="/" className="min-w-0">
-            <span className="block font-[family-name:var(--font-display)] text-lg font-extrabold tracking-tight text-frost sm:text-xl md:text-2xl">
-              {company.brand}
-            </span>
-            <span className="mt-1 hidden whitespace-nowrap text-[11px] uppercase tracking-[0.14em] text-mist sm:block">
-              {company.legalName}
-            </span>
-          </Link>
+      <div className="mx-auto max-w-7xl px-4 py-3 sm:px-5 md:px-8 md:py-5">
+        <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between md:gap-8">
+          {/* Brand block — always owns its own vertical space */}
+          <div className="min-w-0 w-full md:w-auto md:flex-1">
+            <div className="flex items-center justify-between gap-3 md:block">
+              <Link href="/" className="min-w-0 shrink">
+                <span className="block font-[family-name:var(--font-display)] text-[1.05rem] font-extrabold tracking-tight text-frost min-[360px]:text-lg sm:text-xl md:text-2xl">
+                  {company.brand}
+                </span>
+              </Link>
 
-          <nav className="flex shrink-0 items-center gap-2.5 text-sm text-mist sm:gap-4 md:gap-7">
+              {/* Compact nav only on small / mid phones */}
+              <nav className="flex shrink-0 items-center gap-2 text-xs text-mist min-[360px]:gap-2.5 min-[360px]:text-sm md:hidden">
+                <Link href="/#catalog" className="whitespace-nowrap transition hover:text-frost">
+                  Catalog
+                </Link>
+                <Link href="/#partner" className="hidden whitespace-nowrap transition hover:text-frost min-[400px]:inline">
+                  Partnership
+                </Link>
+                <Link
+                  href="/#contact"
+                  className="whitespace-nowrap border border-frost/25 bg-frost/5 px-2 py-1.5 text-frost transition hover:border-ice/50 hover:bg-ice/10 min-[360px]:px-2.5"
+                >
+                  Contact
+                </Link>
+              </nav>
+            </div>
+
+            {/* Legal name on its own full-width line — never beside the nav */}
+            <p className="mt-1.5 max-w-full text-[0.62rem] uppercase leading-snug tracking-[0.05em] text-mist min-[360px]:text-[0.68rem] sm:text-[0.72rem] md:mt-1 md:text-[11px] md:tracking-[0.14em]">
+              {company.legalName}
+            </p>
+          </div>
+
+          {/* Full nav from tablet/desktop up */}
+          <nav className="hidden shrink-0 items-center gap-6 text-sm text-mist md:flex md:gap-7">
             <Link href="/#catalog" className="transition hover:text-frost">
               Catalog
             </Link>
-            <Link href="/#partner" className="hidden transition hover:text-frost md:inline">
+            <Link href="/#partner" className="transition hover:text-frost">
               Partnership
             </Link>
             <Link
               href="/#contact"
-              className="border border-frost/25 bg-frost/5 px-2.5 py-1.5 text-frost transition hover:border-ice/50 hover:bg-ice/10 sm:px-3 sm:py-2 md:px-4"
+              className="border border-frost/25 bg-frost/5 px-4 py-2 text-frost transition hover:border-ice/50 hover:bg-ice/10"
             >
               Contact
             </Link>
           </nav>
         </div>
-
-        {/* Full legal name on its own row for small phones — never truncated */}
-        <p className="mt-2 whitespace-nowrap text-[clamp(0.58rem,2.9vw,0.72rem)] uppercase leading-none tracking-[0.04em] text-mist sm:hidden">
-          {company.legalName}
-        </p>
       </div>
     </header>
   );

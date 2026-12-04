@@ -28,15 +28,15 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,12,15,0.45)_0%,rgba(10,12,15,0.2)_40%,rgba(10,12,15,0.9)_100%)]" />
         </div>
 
-        <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-4 pb-12 pt-28 sm:px-5 sm:pb-16 sm:pt-32 md:px-8 md:pb-20">
+        <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-4 pb-12 pt-32 sm:px-5 sm:pb-16 sm:pt-36 md:px-8 md:pb-20 md:pt-40">
           <div className="w-full max-w-3xl">
             <p className="animate-rise text-[10px] uppercase tracking-[0.22em] text-ice sm:text-[11px] sm:tracking-[0.28em]">
               Official GREATEST B2B partner
             </p>
-            <h1 className="animate-rise-delay mt-4 whitespace-nowrap font-[family-name:var(--font-display)] text-[1.65rem] font-extrabold leading-none tracking-tight text-frost min-[380px]:text-[1.85rem] sm:text-5xl md:text-6xl lg:text-7xl">
+            <h1 className="animate-rise-delay mt-3 whitespace-nowrap font-[family-name:var(--font-display)] text-[clamp(1.35rem,7.2vw,1.85rem)] font-extrabold leading-none tracking-tight text-frost sm:mt-4 sm:text-5xl md:text-6xl lg:text-7xl">
               {company.brand}
             </h1>
-            <p className="animate-rise-delay mt-3 text-[11px] uppercase leading-relaxed tracking-[0.12em] text-mist sm:text-sm sm:tracking-[0.14em]">
+            <p className="animate-rise-delay mt-2 text-[10px] uppercase leading-snug tracking-[0.08em] text-mist min-[360px]:text-[11px] sm:mt-3 sm:text-sm sm:tracking-[0.14em]">
               {company.legalName}
             </p>
             <p className="animate-rise-delay-2 mt-5 max-w-xl text-[15px] leading-relaxed text-mist sm:mt-6 sm:text-base md:text-lg">
