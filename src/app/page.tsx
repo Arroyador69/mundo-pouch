@@ -55,7 +55,7 @@ export default function HomePage() {
                 href="#partner"
                 className="border border-frost/30 px-6 py-3 text-sm font-semibold uppercase tracking-[0.16em] text-frost transition hover:border-ice hover:text-ice"
               >
-                Málaga partnership
+                Malta partnership
               </a>
             </div>
           </div>
@@ -115,14 +115,21 @@ export default function HomePage() {
         <div>
           <p className="text-[11px] uppercase tracking-[0.28em] text-ice">Partnership</p>
           <h2 className="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold tracking-tight text-frost md:text-5xl">
-            Looking for a partner in Málaga.
+            Looking for partners — especially in Malta.
           </h2>
           <p className="mt-5 text-base leading-relaxed text-mist">
-            We are actively seeking a local partner in Málaga. If you are interested,
-            send your email and we will share exact pricing and the full commercial
-            structure for your market.
+            Our priority market right now is <strong className="font-semibold text-frost">Malta</strong>.
+            We are also open to partners in the Canary Islands and Alicante. If you are
+            interested, send your email and we will share exact pricing and the full
+            commercial structure for your market.
           </p>
           <ul className="mt-6 space-y-3 text-sm text-mist">
+            <li className="border-l border-ice/40 pl-4">
+              Priority: Malta wholesale opportunity
+            </li>
+            <li className="border-l border-ice/40 pl-4">
+              Also open: Canary Islands &amp; Alicante
+            </li>
             <li className="border-l border-ice/40 pl-4">
               Wholesale prices (ex-tax / net)
             </li>
@@ -140,7 +147,8 @@ export default function HomePage() {
         <div className="border border-line bg-ink-soft p-6 md:p-8">
           <p className="text-[11px] uppercase tracking-[0.2em] text-ice">Request information</p>
           <p className="mt-3 text-sm text-mist">
-            Leave your email and we will send confidential terms for the Málaga opportunity.
+            Leave your email and we will send confidential terms — Malta first, also
+            Canary Islands and Alicante.
           </p>
           <PartnerForm />
         </div>
