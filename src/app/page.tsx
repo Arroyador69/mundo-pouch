@@ -33,7 +33,7 @@ export default function HomePage() {
             <p className="animate-rise text-[10px] uppercase tracking-[0.22em] text-ice sm:text-[11px] sm:tracking-[0.28em]">
               Official GREATEST B2B partner
             </p>
-            <h1 className="animate-rise-delay mt-3 font-[family-name:var(--font-display)] text-3xl font-extrabold leading-[1.05] tracking-tight text-frost sm:mt-4 sm:text-5xl md:text-6xl">
+            <h1 className="animate-rise-delay mt-3 whitespace-nowrap font-[family-name:var(--font-display)] text-[clamp(1.05rem,4.6vw,1.75rem)] font-extrabold leading-none tracking-tight text-frost sm:mt-4 sm:text-4xl md:text-5xl lg:text-6xl">
               {company.legalName}
             </h1>
             <p className="animate-rise-delay-2 mt-5 max-w-xl text-[15px] leading-relaxed text-mist sm:mt-6 sm:text-base md:text-lg">
