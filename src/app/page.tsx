@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ContactForm } from "@/components/ContactForm";
 import { BrandMark, Header } from "@/components/Header";
 import { PartnerForm } from "@/components/PartnerForm";
@@ -13,8 +14,21 @@ export default function HomePage() {
     <main>
       <Header />
 
-      <section className="relative overflow-hidden noise border-b border-line bg-[radial-gradient(ellipse_at_top_left,rgba(126,200,227,0.16),transparent_45%),radial-gradient(ellipse_at_bottom_right,rgba(58,159,191,0.1),transparent_40%),linear-gradient(180deg,#12161d_0%,#0a0c0f_100%)]">
-        <div className="relative mx-auto max-w-7xl px-5 pb-16 pt-32 md:px-8 md:pb-20 md:pt-40">
+      <section className="relative min-h-[100svh] overflow-hidden noise border-b border-line">
+        <div className="absolute inset-0">
+          <Image
+            src="/brand/hero.jpg"
+            alt="Professional wholesale warehouse ready for GREATEST product distribution"
+            fill
+            priority
+            className="hero-media object-cover object-center"
+            sizes="100vw"
+          />
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,12,15,0.88)_0%,rgba(10,12,15,0.62)_50%,rgba(10,12,15,0.4)_100%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,12,15,0.45)_0%,rgba(10,12,15,0.2)_40%,rgba(10,12,15,0.9)_100%)]" />
+        </div>
+
+        <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-5 pb-16 pt-32 md:px-8 md:pb-20">
           <div className="max-w-3xl">
             <p className="animate-rise text-[11px] uppercase tracking-[0.28em] text-ice">
               Official GREATEST B2B partner
@@ -26,9 +40,9 @@ export default function HomePage() {
               {company.legalName}
             </p>
             <p className="animate-rise-delay-2 mt-6 max-w-xl text-base leading-relaxed text-mist md:text-lg">
-              A simple wholesale catalog for commercial calls with retailers,
-              distributors, and partners. No public prices — request exact terms,
-              taxes, and landed costs directly.
+              Wholesale supply from a professional logistics setup — catalog ready
+              for commercial calls with retailers, distributors, and partners.
+              No public prices: request exact terms, taxes, and landed costs directly.
             </p>
             <div className="animate-rise-delay-2 mt-8 flex flex-wrap gap-3">
               <a
