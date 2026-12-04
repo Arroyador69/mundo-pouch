@@ -33,12 +33,9 @@ export default function HomePage() {
             <p className="animate-rise text-[10px] uppercase tracking-[0.22em] text-ice sm:text-[11px] sm:tracking-[0.28em]">
               Official GREATEST B2B partner
             </p>
-            <h1 className="animate-rise-delay mt-3 whitespace-nowrap font-[family-name:var(--font-display)] text-[clamp(1.35rem,7.2vw,1.85rem)] font-extrabold leading-none tracking-tight text-frost sm:mt-4 sm:text-5xl md:text-6xl lg:text-7xl">
-              {company.brand}
-            </h1>
-            <p className="animate-rise-delay mt-2 text-[10px] uppercase leading-snug tracking-[0.08em] text-mist min-[360px]:text-[11px] sm:mt-3 sm:text-sm sm:tracking-[0.14em]">
+            <h1 className="animate-rise-delay mt-3 font-[family-name:var(--font-display)] text-3xl font-extrabold leading-[1.05] tracking-tight text-frost sm:mt-4 sm:text-5xl md:text-6xl">
               {company.legalName}
-            </p>
+            </h1>
             <p className="animate-rise-delay-2 mt-5 max-w-xl text-[15px] leading-relaxed text-mist sm:mt-6 sm:text-base md:text-lg">
               Wholesale supply from a professional logistics setup — catalog ready
               for commercial calls with retailers, distributors, and partners.
