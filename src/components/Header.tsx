@@ -38,9 +38,8 @@ export function Header({ solid = false }: { solid?: boolean }) {
           <span className="block font-[family-name:var(--font-display)] text-lg font-extrabold tracking-tight text-white sm:text-xl md:text-2xl">
             {company.brand}
           </span>
-          <span className="mt-1 block text-[0.58rem] uppercase leading-[1.2] tracking-[0.05em] text-white/65 min-[360px]:text-[0.65rem] sm:text-[0.72rem] md:text-[11px] md:tracking-[0.14em]">
-            <span className="block">{company.legalNameLines[0]}</span>
-            <span className="block">{company.legalNameLines[1]}</span>
+          <span className="mt-1 hidden text-[11px] uppercase leading-[1.2] tracking-[0.14em] text-white/65 md:block">
+            {company.legalName}
           </span>
         </Link>
 
