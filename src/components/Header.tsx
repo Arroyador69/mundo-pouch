@@ -1,8 +1,30 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { company } from "@/data/company";
 
+const navLinks = [
+  { href: "/#catalog", label: "Catalog" },
+  { href: "/#partner", label: "Partnership" },
+  { href: "/#contact", label: "Contact" },
+] as const;
+
 export function Header({ solid = false }: { solid?: boolean }) {
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
+  function closeMenu() {
+    setOpen(false);
+  }
+
   return (
     <header
       className={
@@ -11,55 +33,89 @@ export function Header({ solid = false }: { solid?: boolean }) {
           : "absolute inset-x-0 top-0 z-40 border-b border-white/10 bg-black md:bg-black/95"
       }
     >
-      <div className="mx-auto max-w-7xl px-4 py-3 pt-[max(0.75rem,env(safe-area-inset-top))] sm:px-5 md:px-8 md:py-4">
-        <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between md:gap-8">
-          <div className="min-w-0 w-full md:w-auto md:flex-1">
-            <div className="flex items-center justify-between gap-3 md:block">
-              <Link href="/" className="min-w-0 shrink">
-                <span className="block font-[family-name:var(--font-display)] text-[1.05rem] font-extrabold tracking-tight text-white min-[360px]:text-lg sm:text-xl md:text-2xl">
-                  {company.brand}
-                </span>
-              </Link>
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 pt-[max(0.75rem,env(safe-area-inset-top))] sm:px-5 md:px-8 md:py-4">
+        <Link href="/" className="min-w-0" onClick={closeMenu}>
+          <span className="block font-[family-name:var(--font-display)] text-lg font-extrabold tracking-tight text-white sm:text-xl md:text-2xl">
+            {company.brand}
+          </span>
+          <span className="mt-1 block text-[0.62rem] uppercase leading-snug tracking-[0.05em] text-white/65 min-[360px]:text-[0.68rem] sm:text-[0.72rem] md:text-[11px] md:tracking-[0.14em]">
+            {company.legalName}
+          </span>
+        </Link>
 
-              <nav className="flex shrink-0 items-center gap-2 text-xs text-white/75 min-[360px]:gap-2.5 min-[360px]:text-sm md:hidden">
-                <Link href="/#catalog" className="whitespace-nowrap transition hover:text-white">
-                  Catalog
-                </Link>
-                <Link
-                  href="/#partner"
-                  className="hidden whitespace-nowrap transition hover:text-white min-[400px]:inline"
-                >
-                  Partnership
-                </Link>
-                <Link
-                  href="/#contact"
-                  className="whitespace-nowrap border border-white/35 bg-white/5 px-2 py-1.5 text-white transition hover:border-ice hover:bg-white/10 min-[360px]:px-2.5"
-                >
-                  Contact
-                </Link>
-              </nav>
-            </div>
-
-            <p className="mt-1.5 max-w-full text-[0.62rem] uppercase leading-snug tracking-[0.05em] text-white/65 min-[360px]:text-[0.68rem] sm:text-[0.72rem] md:mt-1 md:text-[11px] md:tracking-[0.14em]">
-              {company.legalName}
-            </p>
-          </div>
-
-          <nav className="hidden shrink-0 items-center gap-6 text-sm text-white/75 md:flex md:gap-7">
-            <Link href="/#catalog" className="transition hover:text-white">
-              Catalog
-            </Link>
-            <Link href="/#partner" className="transition hover:text-white">
-              Partnership
-            </Link>
+        {/* Desktop nav */}
+        <nav className="hidden items-center gap-7 text-sm text-white/75 md:flex">
+          {navLinks.map((link) => (
             <Link
-              href="/#contact"
-              className="border border-white/35 bg-white/5 px-4 py-2 text-white transition hover:border-ice hover:bg-white/10"
+              key={link.href}
+              href={link.href}
+              className={
+                link.label === "Contact"
+                  ? "border border-white/35 bg-white/5 px-4 py-2 text-white transition hover:border-ice hover:bg-white/10"
+                  : "transition hover:text-white"
+              }
             >
-              Contact
+              {link.label}
             </Link>
-          </nav>
-        </div>
+          ))}
+        </nav>
+
+        {/* Mobile hamburger */}
+        <button
+          type="button"
+          className="inline-flex h-11 w-11 items-center justify-center border border-white/25 text-white md:hidden"
+          aria-expanded={open}
+          aria-controls="mobile-menu"
+          aria-label={open ? "Close menu" : "Open menu"}
+          onClick={() => setOpen((value) => !value)}
+        >
+          <span className="sr-only">{open ? "Close menu" : "Open menu"}</span>
+          <span className="relative block h-4 w-5">
+            <span
+              className={`absolute left-0 block h-0.5 w-5 bg-white transition ${
+                open ? "top-1.5 rotate-45" : "top-0"
+              }`}
+            />
+            <span
+              className={`absolute left-0 top-1.5 block h-0.5 w-5 bg-white transition ${
+                open ? "opacity-0" : "opacity-100"
+              }`}
+            />
+            <span
+              className={`absolute left-0 block h-0.5 w-5 bg-white transition ${
+                open ? "top-1.5 -rotate-45" : "top-3"
+              }`}
+            />
+          </span>
+        </button>
+      </div>
+
+      {/* Mobile panel */}
+      <div
+        id="mobile-menu"
+        className={`border-t border-white/10 bg-black md:hidden ${
+          open ? "block" : "hidden"
+        }`}
+      >
+        <nav className="mx-auto flex max-w-7xl flex-col px-4 py-4 sm:px-5">
+          {navLinks.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              onClick={closeMenu}
+              className="border-b border-white/10 py-4 text-base font-medium text-white transition hover:text-ice"
+            >
+              {link.label}
+            </Link>
+          ))}
+          <a
+            href={`mailto:${company.email}`}
+            onClick={closeMenu}
+            className="mt-4 inline-flex items-center justify-center bg-white px-4 py-3 text-sm font-semibold uppercase tracking-[0.14em] text-black"
+          >
+            Email us
+          </a>
+        </nav>
       </div>
     </header>
   );
